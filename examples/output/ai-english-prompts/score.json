@@ -1,0 +1,26 @@
+{
+  "total": 8.5,
+  "breakdown": {
+    "audience_size": {
+      "rating": 9.0,
+      "weight": 0.3,
+      "contribution": 2.7
+    },
+    "monetization": {
+      "rating": 8.0,
+      "weight": 0.35,
+      "contribution": 2.8
+    },
+    "cost_efficiency": {
+      "rating": 8.0,
+      "weight": 0.15,
+      "contribution": 1.2
+    },
+    "trend_heat": {
+      "rating": 9.0,
+      "weight": 0.2,
+      "contribution": 1.8
+    }
+  },
+  "verdict": "Priority — produce this week"
+}

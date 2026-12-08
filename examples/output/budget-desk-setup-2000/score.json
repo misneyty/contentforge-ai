@@ -1,0 +1,26 @@
+{
+  "total": 6.15,
+  "breakdown": {
+    "audience_size": {
+      "rating": 7.0,
+      "weight": 0.3,
+      "contribution": 2.1
+    },
+    "monetization": {
+      "rating": 6.0,
+      "weight": 0.35,
+      "contribution": 2.1
+    },
+    "cost_efficiency": {
+      "rating": 5.0,
+      "weight": 0.15,
+      "contribution": 0.75
+    },
+    "trend_heat": {
+      "rating": 6.0,
+      "weight": 0.2,
+      "contribution": 1.2
+    }
+  },
+  "verdict": "Viable — batch with similar topics"
+}
